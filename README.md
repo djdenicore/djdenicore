@@ -25,7 +25,7 @@
 
 ## Текущие проекты
 
-* Haapsaly Bassline - Underground онлайн-радио и музыкальное сообщество.
+* Haapsaly Bassline - независимая event-платформа в сфере hardcore, bass music и жёсткой электронной музыки
 * AzuraCast
 * Собственная инфраструктура
 * Remote DJ
